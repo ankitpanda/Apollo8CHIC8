@@ -86,6 +86,6 @@ The plotting script uses the photograph viewports and CSVs. Editorial labels inc
 
 ## Prior work and credit
 
-The candidate feature was discussed publicly by [Nitarshan Rajkumar](https://x.com/nitarshan/status/2135440252584055211). [Rupert H. Deese’s public analysis](https://rh.deese.org/posts/apollo-8-flash/) describes fitting the Australian coast, five salt lakes and Earth’s edge. See also [Paul White’s satellite-weather comparisons](https://onebigmonkey.com/apollo/CATM2/A08/07/a08_day07.html). This repository tests the proposed identification and makes the measurements inspectable.
+The candidate feature was discussed publicly by [Nitarshan Rajkumar](https://x.com/nitarshan/status/2135440252584055211). See also [Paul White’s satellite-weather comparisons](https://onebigmonkey.com/apollo/CATM2/A08/07/a08_day07.html). The article calculation builds on earlier work by others. This repository provides a separate implementation and a new set of measurements.
 
 Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center. The [Apollo Flight Journal](https://apollojournals.org/afj/ap08fj/photos/16-a.html) and [Project Apollo Archive](https://www.flickr.com/photos/projectapolloarchive/albums/72157659068651638/) provide the image context. When reporting a replication, cite the commit SHA, scan hashes, scale model and apparent edge height. State which results changed.
