@@ -1,0 +1,11 @@
+model,omitted,seconds_from_0730,prediction_error_px
+flexible,Mackay,30.002307,0.347021
+flexible,Disappointment,13.240302,0.724932
+flexible,Gairdner,26.603796,0.718766
+flexible,Frome,21.47736,0.335826
+flexible,Macleod,30.111334,0.324707
+equal,Mackay,107.50838,0.347825
+equal,Disappointment,93.595846,0.442227
+equal,Gairdner,99.565907,0.570977
+equal,Frome,92.679393,0.791865
+equal,Macleod,115.58731,0.678811

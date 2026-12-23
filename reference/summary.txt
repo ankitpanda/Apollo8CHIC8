@@ -1,0 +1,7 @@
+AS08-16-2650 | 27 December 1968 | UTC
+flexible: 07:30:23.774, lake RMS 0.4171 px, edge SD 0.1746 px, scale difference 0.5870%, holdout RMS 0.5255 px
+equal: 07:31:40.894, lake RMS 0.4826 px, edge SD 0.2092 px, scale difference 0.0000%, holdout RMS 0.5883 px
+288 settings, RMS offset from flexible reference 89.48 s
+min / median / max: 07:29:29.393 / 07:31:35.297 / 07:33:35.548
+Within 90 s: 180 of 288
+Distance to Earth center 106634.0 km
